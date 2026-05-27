@@ -1,0 +1,8 @@
+server:
+  port: 8081
+
+camunda:
+  external-task:
+    base-url: http://localhost:8080/engine-rest
+    async-response-timeout: 10000
+    lock-duration: 10000
